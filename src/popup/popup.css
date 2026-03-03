@@ -1,0 +1,217 @@
+:root {
+  color-scheme: light;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 460px;
+  background: #f6f8fb;
+  color: #1a2a3a;
+}
+
+#root {
+  padding: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 14px;
+}
+
+p {
+  margin: 0;
+}
+
+label {
+  font-size: 12px;
+  color: #33485d;
+}
+
+.small {
+  font-size: 12px;
+  color: #4e5f6f;
+}
+
+.status {
+  background: #ffffff;
+  border: 1px solid #d7e1ec;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 10px;
+  display: grid;
+  gap: 4px;
+}
+
+.controls {
+  margin-top: 10px;
+  background: #ffffff;
+  border: 1px solid #d7e1ec;
+  border-radius: 8px;
+  padding: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.date-row,
+.time-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+input[type='number'],
+input[type='time'],
+input[type='date'],
+input[type='text'],
+input[type='url'] {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #b8c7d8;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.temple-search {
+  display: grid;
+  gap: 6px;
+}
+
+.search-results {
+  border: 1px solid #d7e1ec;
+  border-radius: 8px;
+  max-height: 180px;
+  overflow: auto;
+  background: #fbfdff;
+}
+
+.search-result-item {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #e6edf5;
+  background: transparent;
+  text-align: left;
+  padding: 8px;
+  display: grid;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+.search-result-item:hover {
+  background: #eef5ff;
+}
+
+.type-filter-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.type-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.selected-temples {
+  margin-top: 8px;
+  display: grid;
+  gap: 8px;
+}
+
+.selected-temple-item {
+  border: 1px solid #d7e1ec;
+  border-radius: 8px;
+  padding: 8px;
+  background: #f9fbff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+button,
+.link-button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #0a66c2;
+  color: #ffffff;
+}
+
+button.secondary,
+.link-button {
+  background: #e8eef7;
+  color: #1c3c63;
+}
+
+button.danger {
+  background: #ffe8e8;
+  color: #8a1f1f;
+}
+
+.temple-list {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.temple-card {
+  background: #ffffff;
+  border: 1px solid #d7e1ec;
+  border-radius: 8px;
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.openings {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 12px;
+}
+
+.openings li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.appointment-type-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #2a4b6c;
+}
+
+.error {
+  color: #a12a2a;
+  font-size: 12px;
+  margin-top: 8px;
+}

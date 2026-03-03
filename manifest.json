@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Temple Appointment Watcher",
+  "version": "0.1.0",
+  "description": "Polls temple appointment availability using your local logged-in session.",
+  "permissions": [
+    "storage",
+    "cookies",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*.churchofjesuschrist.org/*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Temple Appointment Watcher",
+    "default_popup": "src/popup/index.html"
+  },
+  "icons": {
+    "16": "src/icons/icon.png",
+    "32": "src/icons/icon.png",
+    "48": "src/icons/icon.png",
+    "128": "src/icons/icon.png"
+  }
+}
